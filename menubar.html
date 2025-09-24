@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menubar</title>
+    <style>
+      .menubar {
+        display: inline-block;
+      }
+      .menu {
+        background-color: pink;
+        padding: 10px;
+        color: black;
+        border: none;
+        cursor: pointer;
+      }
+
+      .menulist {
+        display: none;
+        position: absolute;
+        background-color: bisque;
+        z-index: 1;
+      }
+
+      .menulist a {
+        display: block;
+        padding: 10px;
+        text-decoration: none;
+        color: black;
+      }
+
+      .menulist a:hover {
+        background-color: pink;
+      }
+
+      .menubar:hover .menu {
+        background-color: pink;
+      }
+
+      .menubar:hover .menulist {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menubar">
+      <button class="menu">Social Media</button>
+      <div class="menulist">
+        <a href="#">Facebook</a>
+        <a href="#">Intagram</a>
+        <a href="#">Youtube</a>
+        <a href="#">Linkedin</a>
+      </div>
+    </div>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus modi,
+      magnam hic voluptates tenetur impedit libero dolor. Quibusdam illum
+      necessitatibus repellat error nihil, consequuntur sequi, voluptate eius
+      delectus aliquid asperiores!
+    </p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio quos
+      reiciendis perferendis in fugiat voluptatum quis, vel repellat ut,
+      praesentium, ipsa harum consectetur blanditiis. Laborum quis at excepturi
+      dolorem veniam?
+    </p>
+  </body>
+</html>

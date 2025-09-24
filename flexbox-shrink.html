@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Shrink (menyusut)</title>
+
+    <style>
+      .container {
+        display: flex;
+      }
+
+      .content {
+        background-color: pink;
+        border: 2px solid red;
+        margin: 5px;
+        padding: 5px;
+      }
+
+      .content1 {
+        flex-shrink: 1;
+      }
+
+      .content2 {
+        flex-shrink: 2;
+      }
+
+      .content3 {
+        flex-shrink: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="content content1">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus
+        tenetur, ab, molestias, quos aut ratione eveniet quae aliquid tempore
+        alias blanditiis maiores quis. Eligendi nam mollitia, inventore
+        recusandae eum alias?
+      </div>
+      <div class="content content2">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus
+        tenetur, ab, molestias, quos aut ratione eveniet quae aliquid tempore
+        alias blanditiis maiores quis. Eligendi nam mollitia, inventore
+        recusandae eum alias?
+      </div>
+      <div class="content content3">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus
+        tenetur, ab, molestias, quos aut ratione eveniet quae aliquid tempore
+        alias blanditiis maiores quis. Eligendi nam mollitia, inventore
+        recusandae eum alias?
+      </div>
+    </div>
+  </body>
+</html>
